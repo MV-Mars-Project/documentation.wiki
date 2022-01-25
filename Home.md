@@ -1,4 +1,4 @@
-![MTTS-Logo](uploads/11ca0762c0bf0b606e0f4e451b81b05d/MTTS-Logo.png)
+![MTTS-Logo](https://user-images.githubusercontent.com/67873169/151069720-579f60dc-2fff-4504-b945-ecaa2895b2a9.png)
 # Project Name
 > Project II - Analysis and development project -- Martian Travel Tube System -> MTTS
 <hr>
@@ -17,4 +17,4 @@
 
 > [Wireframes](https://xd.adobe.com/view/cc66ed18-d223-4e57-968b-8a55b354a313-9935/?fullscreen)
 
-> [API Spec](https://git.ti.howest.be/TI/2020-2021/s3/project-ii/projects/groep-15/server/-/blob/master/src/main/resources/openapi-group-15.yaml)
+> [OpenAPI Spec](https://github.com/MV-Mars-Project/server/blob/master/src/main/resources/openapi-group-15.yaml)
